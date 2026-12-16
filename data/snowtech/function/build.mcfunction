@@ -75,3 +75,39 @@ setblock 9 110 -7 sea_lantern
 setblock -9 110 8 sea_lantern
 setblock 9 110 8 sea_lantern
 tellraw @a {"text":"Snow Tech Base shell built near coordinates 0 100 0. Read README for next steps.","color":"green"}
+
+
+# Snow Tech Base: entrance tunnel, safe crop beds, spawn and starter supplies
+fill -5 101 -44 5 108 -19 air
+fill -6 100 -44 6 100 -19 polished_deepslate
+fill -6 109 -44 6 109 -19 sea_lantern
+fill -6 101 -44 -6 108 -19 stone_bricks
+fill 6 101 -44 6 108 -19 stone_bricks
+fill -5 102 -44 5 108 -44 spruce_planks
+fill -4 102 -44 4 106 -44 air
+fill 5 102 3 14 102 13 air
+fill 9 101 3 9 101 13 water
+setblock 5 102 3 wheat[age=7]
+setblock 6 102 3 carrots[age=7]
+setblock 7 102 3 potatoes[age=7]
+setblock 8 102 3 beetroot[age=3]
+setblock 10 102 3 wheat[age=7]
+setblock 11 102 3 carrots[age=7]
+setblock 12 102 3 potatoes[age=7]
+setblock 13 102 3 beetroot[age=3]
+fill -10 101 -46 10 101 -38 farmland
+fill 0 101 -46 0 101 -38 water
+fill -10 102 -46 10 102 -38 air
+setblock -9 102 -45 wheat[age=7]
+setblock -8 102 -45 carrots[age=7]
+setblock -7 102 -45 potatoes[age=7]
+setblock -6 102 -45 beetroot[age=3]
+setblock 1 102 -45 wheat[age=7]
+setblock 2 102 -45 carrots[age=7]
+setblock 3 102 -45 potatoes[age=7]
+setworldspawn 0 102 -25
+give @p bread 8
+give @p torch 16
+give @p iron_pickaxe 1
+give @p cooked_beef 8
+tellraw @a {"text":"Snow Tech Base shell built. Starter supplies granted to nearest player. See README for installation and known limitations.","color":"aqua"}
